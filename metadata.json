@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sigma X",
+  "description": "Desafio extremo de matemática com IA, 3 vidas e respostas em texto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
